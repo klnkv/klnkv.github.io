@@ -24,10 +24,22 @@
         location.replace(location.pathname + "?v=" + Date.now());
       });
     </script>
-    <script type="module" crossorigin src="/assets/index-BAmcHPXS.js"></script>
+    <script type="module" crossorigin src="/assets/index-Cd_mmwS_.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-h1SqgD8y.css">
   </head>
   <body>
     <div id="root"></div>
+    <p id="boot" style="position:fixed;left:0;right:0;bottom:24px;text-align:center;font:14px sans-serif;color:#8b8f84">
+      <a id="boot-link" href="" style="color:#e6e2d6"></a>
+    </p>
+    <script>
+      window.setTimeout(function () {
+        if (window.__h6) return;
+        var a = document.getElementById("boot-link");
+        if (!a) return;
+        a.textContent = "Обновить";
+        a.href = location.pathname + "?v=" + Date.now();
+      }, 6000);
+    </script>
   </body>
 </html>
